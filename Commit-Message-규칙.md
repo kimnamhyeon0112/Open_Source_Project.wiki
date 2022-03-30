@@ -36,3 +36,5 @@ feat : 두 string을 비교해 정렬하는 기능 추가
 |test| 테스트 추가, 수정|
 |comment|필요한 주석 추가 및 변경|
 |refactor|기능의 변경 없이 코드를 리팩토링|
+
+*수정: Type에 해당될 것 같지 않은 commit은 type없이 title로만 해당 commit 알 수 있게 한다.
